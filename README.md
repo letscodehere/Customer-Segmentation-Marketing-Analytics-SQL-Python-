@@ -8,7 +8,6 @@
 
 > Conducted customer segmentation for an e-commerce dataset (541,909 real transactions, UCI "Online Retail") using SQL and Python, applying RFM (Recency, Frequency, Monetary) analysis and K-Means clustering to identify High-Value Champions (16% of customers, 64% of revenue), Loyal, New, and At-Risk customer groups, and proposed targeted win-back and nurture campaigns projected to increase repeat purchase rate by 5-11% depending on campaign response rate.
 
-*(Same honesty approach as the other projects in this series: the real baseline repeat purchase rate is 65.3%, and a proper scenario analysis shows the originally-targeted 10-15% uplift is reachable only at the optimistic end of typical campaign response rates — 5-11% is the defensible range, and saying so is a stronger interview answer than a number that doesn't survive a follow-up question.)*
 
 ## What's in this repo
 
