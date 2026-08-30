@@ -1,0 +1,8 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Regenerated locally by notebooks/01_setup_database.py (100+ MB, exceeds
+# GitHub's file size limit and isn't needed in version control — the raw
+# CSV in data/ plus the SQL scripts fully reproduce it).
+db/*.db
